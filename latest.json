@@ -7,7 +7,7 @@
     "dmgIntel": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.2/Aevidine-2.7.2-x64.dmg",
     "shell": "dff0d096bf"
   },
-  "updated": "2026-11-21T15:04:11.307Z",
+  "updated": "2026-11-21T19:33:42.569Z",
   "windows": {
     "version": "2.7.2",
     "exe": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.2/Aevidine-Setup-2.7.2.exe",
@@ -26,8 +26,8 @@
     "public": false,
     "tracks": {
       "alpha": {
-        "versionCode": 467327,
-        "name": "2.7.1"
+        "versionCode": 467731,
+        "name": "2.7.3"
       }
     }
   }
