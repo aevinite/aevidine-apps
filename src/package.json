@@ -3,13 +3,13 @@
   "productName": "Aevidine",
   "version": "1.0.0",
   "private": true,
-  "description": "Aevidine for Windows, Mac and Linux \u2014 a window around https://aevinite.shop (docs/APPS-EVERYWHERE.md, P3).",
+  "description": "Aevidine for Windows, Mac and Linux \u2014 a window around https://aevidine.io (docs/APPS-EVERYWHERE.md, P3).",
   "author": "Aevinite <support@aevinite.com>",
   "homepage": "https://aevidine.aevinite.com",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "start:test": "AEVI_SITE=https://test.aevinite.shop electron .",
+    "start:test": "AEVI_SITE=https://test.aevidine.io electron .",
     "dist:mac": "electron-builder --mac --publish never",
     "dist:linux": "electron-builder --linux --publish never",
     "dist:win": "electron-builder --win --publish never"

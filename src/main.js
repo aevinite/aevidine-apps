@@ -16,9 +16,9 @@ const { app, BrowserWindow, Menu, Notification, dialog, shell, session } = requi
 const path = require("node:path");
 const fs = require("node:fs");
 
-const SITE = (process.env.AEVI_SITE || readSite() || "https://aevinite.shop").replace(/\/+$/, "");
+const SITE = (process.env.AEVI_SITE || readSite() || "https://aevidine.io").replace(/\/+$/, "");
 const SITE_ORIGIN = new URL(SITE).origin;
-const SCHEME = /(^|\.)test\.aevinite\.shop$/.test(new URL(SITE).hostname) ? "aevidine-test" : "aevidine";
+const SCHEME = /(^|\.)test\.aevidine\.io$/.test(new URL(SITE).hostname) ? "aevidine-test" : "aevidine";
 const START = `${SITE}/login`;
 
 function readSite() {
