@@ -1,25 +1,25 @@
 {
   "product": "aevidine",
-  "desktopShell": "dff0d096bf",
+  "desktopShell": "bcb820f7f5",
   "mac": {
-    "version": "2.7.2",
-    "dmg": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.2/Aevidine-2.7.2-arm64.dmg",
-    "dmgIntel": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.2/Aevidine-2.7.2-x64.dmg",
-    "shell": "dff0d096bf"
+    "version": "2.7.42",
+    "dmg": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.42/Aevidine-2.7.42-arm64.dmg",
+    "dmgIntel": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.42/Aevidine-2.7.42-x64.dmg",
+    "shell": "bcb820f7f5"
   },
-  "updated": "2026-12-26T00:10:50.310Z",
+  "updated": "2026-12-26T00:17:30.920Z",
   "windows": {
-    "version": "2.7.2",
-    "exe": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.2/Aevidine-Setup-2.7.2.exe",
+    "version": "2.7.42",
+    "exe": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.42/Aevidine-Setup-2.7.42.exe",
     "store": "ms-windows-store://pdp/?productid=9NK1L7PDHKWJ",
     "storeWeb": "https://apps.microsoft.com/detail/9NK1L7PDHKWJ",
-    "shell": "dff0d096bf"
+    "shell": "bcb820f7f5"
   },
   "linux": {
-    "version": "2.7.2",
-    "appimage": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.2/Aevidine-2.7.2-x86_64.AppImage",
-    "deb": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.2/Aevidine-2.7.2-amd64.deb",
-    "shell": "dff0d096bf"
+    "version": "2.7.42",
+    "appimage": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.42/Aevidine-2.7.42-x86_64.AppImage",
+    "deb": "https://github.com/aevinite/aevidine-apps/releases/download/v2.7.42/Aevidine-2.7.42-amd64.deb",
+    "shell": "bcb820f7f5"
   },
   "android": {
     "store": "https://play.google.com/store/apps/details?id=com.aevinite.aevidine",
