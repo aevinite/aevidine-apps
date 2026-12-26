@@ -160,7 +160,8 @@ jobs:
           npx electron-builder --win appx --publish never "-c.extraMetadata.version=$SV"
           A=$(ls dist/*.appx | head -1)
           # Check what Partner Center will check: the reserved identity, the version, and the sign-in address.
-          unzip -p "$A" AppxManifest.xml > /tmp/manifest.xml
+          # 7z, not unzip: GitHub's Windows machine no longer has unzip (the 2.7.42 build stopped here, 2026-12-26).
+          7z e -so "$A" AppxManifest.xml > /tmp/manifest.xml
           ID=$(node -p 'require("./package.json").build.appx.identityName')
           grep -q "Name=\"$ID\"" /tmp/manifest.xml || { echo "Store package: wrong identity"; exit 1; }
           grep -q "Version=\"$SV.0\"" /tmp/manifest.xml || { echo "Store package: wrong version"; exit 1; }
